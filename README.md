@@ -3,7 +3,7 @@
 
 <p> </p>
 
-  <img align="right" src="https://files.catbox.moe/s27xbh.png" width="500" />
+  <img align="right" src="https://files.catbox.moe/s27xbh.png" width="400" />
 
 <p align="center"><i>🐋 <a href="https://github.com/pt-everypony">ponytown's jay gardiner</a> ♡</i></p>
 
